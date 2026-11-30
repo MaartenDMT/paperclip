@@ -48,6 +48,7 @@ function makeCompany(id: string): Company {
     brandColor: null,
     logoAssetId: null,
     logoUrl: null,
+    metadata: null,
     createdAt: new Date(),
     updatedAt: new Date(),
   };
