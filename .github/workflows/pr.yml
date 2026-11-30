@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - master
+      - 'release/upstream-externalized-2026-07-18'
 
 concurrency:
   group: pr-${{ github.event.pull_request.number }}
