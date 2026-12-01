@@ -125,6 +125,13 @@ describe("plugin database SQL validation", () => {
       )
     ).not.toThrow();
     expect(() =>
+      validatePluginRuntimeQuery(
+        "SELECT id FROM public.issue_thread_interactions WHERE status = $1",
+        "plugin_test",
+        ["issue_thread_interactions"],
+      )
+    ).not.toThrow();
+    expect(() =>
       validatePluginRuntimeExecute("UPDATE public.issues SET title = $1", "plugin_test")
     ).toThrow(/namespace/i);
   });
