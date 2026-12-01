@@ -1332,6 +1332,7 @@ export const PLUGIN_DATABASE_CORE_READ_TABLES = [
   "issue_documents",
   "issue_relations",
   "issue_comments",
+  "issue_thread_interactions",
   "heartbeat_runs",
   "cost_events",
   "approvals",
